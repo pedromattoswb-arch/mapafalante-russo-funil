@@ -1,0 +1,16 @@
+{
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "redirects": [
+  { "source": "/assets/img/:f(.*)", "missing": [{ "type": "header", "key": "referer", "value": "https://mapafalante-russo\\.vercel\\.app/.*" }], "destination": "/", "permanent": false }
+ ],
+ "rewrites": [
+  { "source": "/app/:path((?!.*\\.).*)", "destination": "/app/index.html" }
+ ],
+ "headers": [
+  { "source": "/app/sw.js", "headers": [{ "key": "Service-Worker-Allowed", "value": "/app" }, { "key": "Cache-Control", "value": "no-cache" }] },
+  { "source": "/k/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }, { "key": "X-Robots-Tag", "value": "noindex" }] },
+  { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] },
+  { "source": "/(.*)", "headers": [{ "key": "X-Frame-Options", "value": "DENY" }, { "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
+ ]
+}
