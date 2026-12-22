@@ -1,4 +1,4 @@
-/* Mapa Falante (idiomas) · Passaporte: Conversação em 30 dias no idioma + os outros 9 idiomas.
+/* Mapa Falante (idiomas) · Passaporte: Conversação em 30 dias no idioma + os outros 9 idiomas + Braille e Libras.
    Fica por cima do app, sem mexer no código dele. O idioma vem do atributo data-l do <script>. */
 (function () {
   'use strict';
@@ -22,6 +22,7 @@
     ['Alemão', 'mapafalante-alemao', '🇩🇪'], ['Russo', 'mapafalante-russo', '🇷🇺'], ['Japonês', 'mapafalante-japones', '🇯🇵'],
     ['Coreano', 'mapafalante-coreano', '🇰🇷'], ['Mandarim', 'mapafalante-mandarim', '🇨🇳'], ['Árabe', 'mapafalante-arabe', '🇸🇦']
   ];
+  var SINAIS = [['Braille', 'mapafalante-braille', '⠃'], ['Libras', 'mapafalante-libras', '🤟']];
   var OUTROS = TODOS.filter(function (x) { return x[1] !== C.host; });
   var RTL = L === 'ar';
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -194,7 +195,7 @@
       atualizaMeta().then(function () {
         carregando.remove();
         if (!temPassaporte()) return vendaPassaporte(inn);
-        inn.appendChild(el('p', 'mfx-p', 'Seu Passaporte está liberado: a <b>Conversação em 30 dias em ' + C.n.toLowerCase() + '</b> e os <b>outros 9 idiomas completos</b>.'));
+        inn.appendChild(el('p', 'mfx-p', 'Seu Passaporte está liberado: a <b>Conversação em 30 dias em ' + C.n.toLowerCase() + '</b>, os <b>outros 9 idiomas completos</b> e os apps de <b>Braille</b> e de <b>Libras</b>.'));
         var feitos = le('pp_dias', {}), nf = Object.keys(feitos).length;
         inn.appendChild(el('div', 'mfx-bar', '<i style="width:' + Math.round(nf * 100 / 30) + '%"></i>'));
         inn.appendChild(el('div', 'mfx-mini', nf + ' de 30 conversas concluídas'));
@@ -213,6 +214,10 @@
         inn.appendChild(el('p', 'mfx-p', 'Entre com o mesmo e-mail e a mesma senha deste app.'));
         var g = el('div', 'mfx-grid'); inn.appendChild(g);
         OUTROS.forEach(function (x) { var a = el('a', 'mfx-lang', '<span style="font-size:22px">' + x[2] + '</span>' + x[0]); a.href = 'https://' + x[1] + '.vercel.app/app'; a.target = '_blank'; a.rel = 'noopener'; g.appendChild(a); });
+        inn.appendChild(el('h3', 'mfx-h', 'E mais: Braille e Libras'));
+        inn.appendChild(el('p', 'mfx-p', 'Os apps novos do Mapa Falante, completos: o Braille mostra os pontos de cada letra e a Libras mostra o sinal de cada palavra. Mesmo e-mail e mesma senha.'));
+        var g2 = el('div', 'mfx-grid'); inn.appendChild(g2);
+        SINAIS.forEach(function (x) { var a = el('a', 'mfx-lang', '<span style="font-size:22px">' + x[2] + '</span>' + x[0]); a.href = 'https://' + x[1] + '.vercel.app/app'; a.target = '_blank'; a.rel = 'noopener'; g2.appendChild(a); });
       });
     });
   }
@@ -242,13 +247,14 @@
     });
   }
   function vendaPassaporte(inn) {
-    inn.appendChild(el('div', 'mfx-en', 'Leve o seu ' + C.n.toLowerCase() + ' para a conversa e ganhe mais 9 idiomas'));
+    inn.appendChild(el('div', 'mfx-en', 'Leve o seu ' + C.n.toLowerCase() + ' para a conversa e ganhe mais 9 idiomas, Braille e Libras'));
     inn.appendChild(el('p', 'mfx-p', 'Os mapas te dão o vocabulário. O Passaporte coloca você para conversar: 30 situações reais em ' + C.n.toLowerCase() + ', uma por dia, com áudio de cada fala e treino da sua parte com o microfone.'));
     var bx = el('div', 'mfx-box'); inn.appendChild(bx);
     bx.innerHTML = '<b>O que vem no Passaporte</b><ul class="mfx-ul">' +
       '<li><b>Conversação em 30 dias em ' + C.n.toLowerCase() + '</b>: aeroporto, hotel, restaurante, entrevista de emprego, reunião, médico e mais</li>' +
       '<li>Cada fala com áudio' + (C.p === 'mfz' || C.p === 'mfru' || C.p === 'mfar' ? ', pronúncia escrita em letras do nosso alfabeto' : '') + ' e tradução, e você treina a sua parte falando</li>' +
       '<li><b>Os outros 9 idiomas completos</b>: ' + OUTROS.map(function (x) { return x[0].toLowerCase(); }).join(', ').replace(/, ([^,]+)$/, ' e $1') + '</li>' +
+      '<li><b>Braille e Libras completos</b>: os apps novos do Mapa Falante, com os pontos de cada letra e o sinal de cada palavra</li>' +
       '<li>Mesmo login, acesso para sempre</li></ul>' +
       '<div class="mfx-preco">R$ 67,90</div><div class="mfx-pt">pagamento único · acesso na hora · 7 dias de garantia</div>';
     var c = el('a', 'mfx-btn', 'Quero o Passaporte · R$ 67,90'); c.href = CHECKOUT; c.target = '_blank'; c.rel = 'noopener'; bx.appendChild(c);
@@ -266,7 +272,7 @@
     var sec = el('section', 'mfx-sec');
     sec.appendChild(el('h3', 'mfx-h', 'Novidade no seu app'));
     var tem = temPassaporte();
-    var b = el('button', 'mfx-card', '<span class="ic">🎒</span><div class="tx"><b>Passaporte Mapa Falante' + (tem ? '' : ' <span class="mfx-tag">EXTRA</span>') + '</b><span>' + (tem ? 'Conversação em 30 dias e os seus outros 9 idiomas.' : 'Conversação em 30 dias em ' + C.n.toLowerCase() + ' + 9 idiomas completos.') + '</span></div>');
+    var b = el('button', 'mfx-card', '<span class="ic">🎒</span><div class="tx"><b>Passaporte Mapa Falante' + (tem ? '' : ' <span class="mfx-tag">EXTRA</span>') + '</b><span>' + (tem ? 'Conversação em 30 dias, os seus outros 9 idiomas, Braille e Libras.' : 'Conversação em 30 dias em ' + C.n.toLowerCase() + ' + 9 idiomas, Braille e Libras.') + '</span></div>');
     b.onclick = passaporte; sec.appendChild(b);
     linha.parentElement.insertBefore(sec, linha);
   }
