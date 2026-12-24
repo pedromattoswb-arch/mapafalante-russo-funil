@@ -1,0 +1,479 @@
+/* === CRO BOOST: High-Contrast Typography, Pre-Offer Bridge, Buyer Stories & Facebook Comments === */
+/* 1. Eliminate faded / low-contrast / washed-out fonts globally */
+.sub, .lead, .hero p.sub, .sec .lead, .faq details p, .qa p, .step span, .step p,
+.pain span, .gar span, .gar p, .ksafe span, .mini, .pu, .pn, .hint, .small, figcaption, .foot {
+  opacity: 1 !important;
+}
+body:not(.dark) .sub,
+body:not(.dark) .hero p.sub,
+body:not(.dark) .sec:not(.dark) .lead,
+body:not(.dark) .sec:not(.dark) .small,
+body:not(.dark) .faq details p,
+body:not(.dark) .qa p,
+body:not(.dark) .step span,
+body:not(.dark) .pain span,
+body:not(.dark) .gar span,
+body:not(.dark) .gar p,
+body:not(.dark) .ksafe span,
+body:not(.dark) .mini,
+body:not(.dark) .pu,
+body:not(.dark) .pn,
+body:not(.dark) .hint,
+body:not(.dark) figcaption {
+  color: #1F2937 !important;
+}
+.sec.dark .lead, .sec.dark p, .sec.dark .small, .sec.dark li, .sec.dark .sub,
+.extra .lead, .extra li, .extra p, .extra .sub,
+.card.dark p, .card.dark li, .card.dark span, .card.dark .sub, .card.dark .mini,
+.offer p, .offer span, .offer .micro, .offer .mini, .price .of, .price .u {
+  color: #F8FAFC !important;
+  opacity: 1 !important;
+}
+.plan li.no {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+.plan .pr s, .pop .pp s {
+  color: #64748B !important;
+  opacity: 1 !important;
+}
+.btn small, .kcta small {
+  opacity: 1 !important;
+  color: inherit !important;
+  font-weight: 700 !important;
+}
+.k, .eyebrow {
+  opacity: 1 !important;
+  font-weight: 800 !important;
+}
+
+/* 2. Cold-Traffic Hero Hook Pill */
+.cro-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #0F172A;
+  color: #FFFFFF !important;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.3;
+  padding: 7px 14px;
+  border-radius: 999px;
+  margin: 0 0 14px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.cro-hero-pill .cro-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22C55E;
+  flex: none;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.28);
+}
+
+/* 3. Quiz Personalized Result Hook Banner */
+.cro-quiz-hook {
+  max-width: 680px;
+  margin: 0 auto 22px;
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  color: #FFFFFF !important;
+  border: 2px solid #22C55E;
+  border-radius: 20px;
+  padding: 20px 18px;
+  text-align: center;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.22);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.cro-quiz-hook * { color: #FFFFFF !important; }
+.cro-quiz-hook .cro-qh-badge {
+  display: inline-block;
+  background: #22C55E;
+  color: #052E16 !important;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.cro-quiz-hook h3 {
+  font-size: 21px !important;
+  line-height: 1.25 !important;
+  font-weight: 900 !important;
+  margin: 0 0 8px !important;
+  color: #FFFFFF !important;
+}
+.cro-quiz-hook p {
+  font-size: 15.5px !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+  color: #F1F5F9 !important;
+}
+
+/* 4. Main CRO Proof + Bridge Container (inserted directly before offer/plans) */
+.cro-proof-wrap {
+  max-width: 720px;
+  margin: 28px auto 26px;
+  padding: 0 14px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  text-align: left;
+  color: #111827;
+  box-sizing: border-box;
+}
+.cro-proof-wrap *, .cro-proof-wrap *::before, .cro-proof-wrap *::after {
+  box-sizing: border-box;
+}
+
+/* Pre-Offer Persuasion & Objection-Killer Bridge */
+.cro-bridge {
+  background: linear-gradient(145deg, #0F172A 0%, #1E293B 100%);
+  color: #FFFFFF;
+  border-radius: 20px;
+  padding: 24px 20px;
+  margin-bottom: 24px;
+  border: 2px solid #FACC15;
+  box-shadow: 0 18px 38px rgba(15, 23, 42, 0.22);
+}
+.cro-bridge-eyebrow {
+  display: inline-block;
+  background: #FACC15;
+  color: #0F172A !important;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.cro-bridge h3 {
+  font-size: 23px !important;
+  line-height: 1.22 !important;
+  font-weight: 900 !important;
+  color: #FFFFFF !important;
+  margin: 0 0 10px !important;
+  font-family: inherit !important;
+}
+.cro-bridge-sub {
+  font-size: 16px !important;
+  line-height: 1.55 !important;
+  color: #F1F5F9 !important;
+  margin: 0 0 16px !important;
+}
+.cro-bridge-list {
+  list-style: none !important;
+  margin: 0 0 16px !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cro-bridge-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15.5px !important;
+  line-height: 1.45 !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  padding: 0 !important;
+}
+.cro-bridge-list li::before {
+  content: '✓';
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #22C55E;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 900;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  position: static !important;
+}
+.cro-cta-micro {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  color: #FEF08A !important;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Section Title for Social Proof */
+.cro-social-head {
+  text-align: center;
+  margin: 0 0 16px;
+}
+.cro-social-head .cro-sh-pill {
+  display: inline-block;
+  background: #DCFCE7;
+  color: #14532D !important;
+  border: 1px solid #86EFAC;
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.cro-social-head h3 {
+  font-size: 22px !important;
+  line-height: 1.25 !important;
+  font-weight: 900 !important;
+  color: #0F172A !important;
+  margin: 0 !important;
+  font-family: inherit !important;
+}
+.sec.dark .cro-social-head h3,
+.card.dark .cro-social-head h3 {
+  color: #FFFFFF !important;
+}
+
+/* 5. Highlight Buyer Stories Cards (Real Photos + 5 Stars) */
+.cro-stories {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.cro-story {
+  background: #FFFFFF !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+.cro-story-av {
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  flex: none !important;
+  border: 2px solid #16A34A !important;
+  display: block !important;
+  margin: 0 !important;
+}
+.cro-story-body {
+  flex: 1;
+  min-width: 0;
+}
+.cro-story-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 5px;
+}
+.cro-story-name {
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  color: #0F172A !important;
+}
+.cro-story-city {
+  font-weight: 600 !important;
+  color: #334155 !important;
+  font-size: 13.5px !important;
+}
+.cro-stars {
+  color: #D97706 !important;
+  font-size: 14px;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+.cro-story-text {
+  font-size: 15px !important;
+  line-height: 1.5 !important;
+  color: #111827 !important;
+  font-weight: 500 !important;
+  margin: 0 !important;
+}
+
+/* 6. Facebook Comments Widget (Ultra-Readable, All Replies Expanded) */
+.cro-fb {
+  background: #FFFFFF !important;
+  color: #050505 !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+.cro-fb-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 15px;
+  border-bottom: 1px solid #E4E6EB;
+  background: #FFFFFF;
+}
+.cro-fb-hd-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #050505 !important;
+}
+.cro-fb-hd-right {
+  font-size: 13px;
+  font-weight: 700;
+  color: #334155 !important;
+}
+.cro-fb-sort {
+  padding: 8px 15px;
+  border-bottom: 1px solid #E4E6EB;
+  font-size: 12.5px;
+  color: #334155 !important;
+  background: #F8FAFC;
+}
+.cro-fb-sort b {
+  color: #050505 !important;
+  font-weight: 800;
+}
+.cro-fb-list {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.cro-fb-item {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.cro-fb-av {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  flex: none !important;
+  border: 1px solid rgba(0, 0, 0, 0.14) !important;
+  display: block !important;
+  margin: 0 !important;
+}
+.cro-fb-reply .cro-fb-av {
+  width: 32px !important;
+  height: 32px !important;
+}
+.cro-fb-col {
+  flex: 1;
+  min-width: 0;
+}
+.cro-fb-bubble {
+  background: #F0F2F5 !important;
+  border-radius: 16px;
+  padding: 10px 13px;
+  color: #050505 !important;
+}
+.cro-fb-author {
+  display: block;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  color: #050505 !important;
+  line-height: 1.25;
+  margin-bottom: 3px;
+}
+.cro-fb-text {
+  font-size: 14.5px !important;
+  line-height: 1.45 !important;
+  color: #0F172A !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+  word-wrap: break-word;
+}
+.cro-fb-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 8px 0;
+  font-size: 12.5px;
+}
+.cro-fb-like-btn {
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  font-family: inherit !important;
+  font-size: 12.5px !important;
+  font-weight: 800 !important;
+  color: #334155 !important;
+  cursor: pointer;
+  min-height: 0 !important;
+  box-shadow: none !important;
+  animation: none !important;
+  text-transform: none !important;
+}
+.cro-fb-like-btn::after { content: none !important; }
+.cro-fb-like-btn.liked { color: #1877F2 !important; }
+.cro-fb-time {
+  color: #475569 !important;
+  font-weight: 600;
+}
+.cro-fb-likes {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #334155 !important;
+}
+.cro-fb-thumb {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #18AFFF, #0062E0);
+  color: #FFFFFF;
+  font-size: 10px;
+}
+.cro-fb-replies {
+  margin-top: 8px;
+  padding-left: 10px;
+  border-left: 2px solid #CBD5E1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cro-fb-reply {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.cro-fb-ft {
+  padding: 10px 15px;
+  background: #F8FAFC;
+  border-top: 1px solid #E4E6EB;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #334155 !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+@media (max-width: 520px) {
+  .cro-proof-wrap { padding: 0 8px; }
+  .cro-bridge { padding: 20px 16px; }
+  .cro-bridge h3 { font-size: 20px !important; }
+  .cro-story { padding: 13px; gap: 11px; }
+  .cro-story-av { width: 44px !important; height: 44px !important; }
+}
