@@ -57,7 +57,30 @@
 .nv{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:18px 16px;margin:16px 0 4px;position:relative}.nv h3{font:800 21px var(--fh,inherit);color:var(--ink);margin:6px 0 6px}.nv p{font-size:15.5px;color:var(--ink2);margin:0 0 8px;line-height:1.5}.nvt{display:inline-block;background:#FFB01F;color:#1D2340;font:800 14px var(--fb);letter-spacing:.06em;padding:4px 10px;border-radius:99px}.nvd img{border-color:var(--line)!important}.nvd figcaption{color:var(--ink2)!important}.nvp{font-size:14px!important;color:var(--mut)!important}.xs{background:#F2F5FF;border:2px dashed #3765EA;border-radius:20px;padding:18px 16px;margin:22px 0 4px;text-align:center}.xs h3{font:800 20px var(--fh,inherit);color:var(--ink);margin:6px 0}.xs p{font-size:15px;color:var(--ink2);line-height:1.5;margin:0 0 12px}.xsb{display:block;background:#3765EA;color:#fff;text-decoration:none;font:800 16px var(--fb);padding:15px 14px;border-radius:14px}.xs small{display:block;color:var(--mut);font-size:14px;margin-top:8px}
 </style>
 <style>/* contraste-obrigado */.vs .b h4{color:color-mix(in srgb,var(--coral) 82%,#000)}.xs .k{color:color-mix(in srgb,var(--sky,#3765EA) 82%,#000)}</style>
-</head><body>
+<!--kit-css--><style>
+.kpill{display:inline-flex;align-items:center;gap:8px;background:#111;color:#fff;font-weight:800;font-size:15px;padding:8px 14px;border-radius:999px;margin:6px 0 12px}
+.kpill i{width:9px;height:9px;border-radius:50%;background:#ff3b3b;box-shadow:0 0 0 0 rgba(255,59,59,.7);animation:kpd 1.4s infinite}
+@keyframes kpd{0%{box-shadow:0 0 0 0 rgba(255,59,59,.7)}70%{box-shadow:0 0 0 10px rgba(255,59,59,0)}100%{box-shadow:0 0 0 0 rgba(255,59,59,0)}}
+.kvsl{margin:6px auto 14px;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);max-width:420px;background:#000}
+.kcta,.btn{font-weight:900!important;letter-spacing:.2px;text-transform:uppercase;border-radius:16px!important;
+  background:linear-gradient(180deg,#22C55E,#15803D)!important;color:#fff!important;box-shadow:0 10px 24px rgba(21,128,61,.38),inset 0 -3px 0 rgba(0,0,0,.18)!important;
+  font-size:18px!important;padding:19px 18px!important;min-height:60px;display:flex!important;align-items:center;justify-content:center;gap:8px;text-align:center;
+  animation:kpulse 2.2s ease-in-out infinite;border:0!important}
+.kcta:after,.btn:not(.kno):after{content:"→";font-size:20px}
+@keyframes kpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.ktrust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;margin:14px 0 4px;font-size:15px;font-weight:700;color:#14532D}
+.ktrust span{background:#ECFDF3;border:1px solid #BBF7D0;border-radius:999px;padding:7px 12px}
+.ksafe{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid #22C55E;border-radius:18px;padding:14px 16px;margin:16px 0;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.ksafe img{width:84px;height:84px;flex:none}
+.ksafe b{display:block;font-size:18px;color:#111;margin-bottom:2px}.ksafe span{font-size:15px;color:#333;line-height:1.4}
+.kbar{position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(15,15,20,.96);backdrop-filter:blur(6px);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;transform:translateY(120%);transition:transform .3s}
+.kbar.on{transform:none}.kbar .t{color:#fff;font-size:14px;line-height:1.25;flex:1}.kbar .t b{display:block;font-size:16px}
+.kbar a{flex:none;background:linear-gradient(180deg,#22C55E,#15803D);color:#fff;font-weight:900;text-decoration:none;border-radius:12px;padding:14px 16px;font-size:15px;text-transform:uppercase}
+
+.hero h1 em,.hero h1 i{background:linear-gradient(180deg,transparent 58%,#FFE066 58%);font-style:normal;padding:0 2px}
+.k{font-size:14px!important;color:#111!important;background:rgba(0,0,0,.06)!important;padding:5px 10px!important;border-radius:999px!important;display:inline-block;font-weight:800!important;opacity:1!important}
+.strip{font-size:14px!important}.plan li.no{color:#5F6B70!important}.feat em{color:#111!important;font-size:14px!important}.b h4{color:#7A5200!important}.foot,.foot *{font-size:14px!important}.mini,.pu,.hint,figcaption,figcaption *,.cmp li,small{font-size:14px!important}
+</style><style>:root{--mut:#575D80!important;--coral:#B53A0B!important;--mint:#127A67!important}.dtabs{flex-wrap:wrap!important;max-width:100%}.nvp{font-size:14px!important}#teste span.h{background:color-mix(in srgb,var(--c) 55%,#000)!important}html,body{overflow-x:clip}</style><!--/kit-css--></head><body>
 <div class="wrap">
 <nav class="nav"><div class="logo"><img src="/assets/icon.svg" alt="" draggable="false"><span>Mapa Falante</span></div></nav>
 <div class="ok1"><span class="ck">✓</span><div><b>Pagamento aprovado! Seu acesso chega no e-mail em até 2 minutos.</b><span>Procure “Seu acesso ao Mapa Falante Russo chegou” (olhe também em Spam e Promoções) ou <a href="/app">abra o app agora</a>.</span></div></div>
@@ -76,7 +99,7 @@
 <section class="band"><div class="in">
 <span class="k">Para quem quer conversar de verdade</span>
 <h2>Você já tem as palavras. Agora coloque o seu russo para conversar.</h2>
-<p class="lead">O Passaporte Mapa Falante completa o que você acabou de levar: 30 conversas reais em russo, uma por dia, com áudio em cada fala, e você treina a sua parte falando no microfone. E ainda leva os outros 9 idiomas completos e os apps novos de <b>Braille</b> e de <b>Libras</b>, tudo no mesmo login.</p>
+<!--kit-upvsl--><div style="text-align:center"><span class="kpill"><i></i>Assista: 40 segundos antes de abrir o app</span></div><div class="kvsl"><vturb-smartplayer id="vid-6b2cbb40d3d364507cdbe588" style="display:block;margin:0 auto;width:100%;max-width:420px;"></vturb-smartplayer><script type="text/javascript">var s=document.createElement("script");s.src="https://scripts.converteai.net/1bd96b18-151a-461e-85b9-1a68256b8f1d/players/6b2cbb40d3d364507cdbe588/v4/player.js",s.async=!0,document.head.appendChild(s);</script></div><!--/kit-upvsl--><p class="lead">O Passaporte Mapa Falante completa o que você acabou de levar: 30 conversas reais em russo, uma por dia, com áudio em cada fala, e você treina a sua parte falando no microfone. E ainda leva os outros 9 idiomas completos e os apps novos de <b>Braille</b> e de <b>Libras</b>, tudo no mesmo login.</p>
 <div class="duo"><figure><img src="/assets/img/pp_dia.webp" alt="Conversa no aeroporto em russo com áudio e tradução" loading="lazy" draggable="false"><figcaption>Cada fala com áudio e tradução</figcaption></figure>
 <figure><img src="/assets/img/pp_lista.webp" alt="Lista das 30 conversas do Passaporte" loading="lazy" draggable="false"><figcaption>30 conversas, uma por dia</figcaption></figure></div>
 <a class="btn" href="https://pay.cakto.com.br/baaqfd9_1523589" style="margin-top:14px">QUERO O PASSAPORTE · R$ 67,90</a>
@@ -130,4 +153,5 @@
 </div>
 <footer class="foot">© Mapa Falante · <a href="/termos">Termos de uso</a> · <a href="/privacidade">Privacidade</a><br>Material de estudo de idiomas. Os resultados dependem da dedicação de cada pessoa.</footer>
 <script>if(/[?&]p=basico\b/.test(location.search))document.getElementById("upb").style.display="";</script>
-</body></html>
+<!--kit-minf--><script>(function(){function f(){document.querySelectorAll('body *').forEach(function(e){if(e.closest('.kvsl,vturb-smartplayer'))return;var s=getComputedStyle(e);if(e.childNodes.length&&[].some.call(e.childNodes,function(n){return n.nodeType==3&&n.textContent.trim()})&&parseFloat(s.fontSize)<14)e.style.fontSize='14px'})}if(document.readyState!='loading')f();else document.addEventListener('DOMContentLoaded',f);setTimeout(f,1200)})();</script><script>(function(){function P(c){var m=c.match(/[\d.]+/g);return m?m.map(Number):null}function L(r){var a=[r[0],r[1],r[2]].map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*a[0]+.7152*a[1]+.0722*a[2]}function C(a,b){var x=L(a),y=L(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)}function D(r,k){return [Math.round(r[0]*k),Math.round(r[1]*k),Math.round(r[2]*k)]}
+function f(){document.querySelectorAll('body *').forEach(function(e){if(e.closest('.kvsl,vturb-smartplayer,svg,#teste,.mm,[data-nokc]')||e.getAttribute('data-kc'))return;e.setAttribute('data-kc','1');if(![].some.call(e.childNodes,function(n){return n.nodeType==3&&n.textContent.trim()}))return;var s=getComputedStyle(e),fg=P(s.color);if(!fg||(fg[3]!==undefined&&fg[3]<.5))return;var x=e,bg=null;while(x){var b=P(getComputedStyle(x).backgroundColor);if(b&&(b[3]===undefined||b[3]>.5)){bg=b;break}x=x.parentElement}if(!bg)bg=[255,255,255];if(C(fg,bg)>=4.6)return;var n=0;if(L(fg)>L(bg)){if(!x||(x!==e&&x!==e.parentElement))return;var R=x.getBoundingClientRect();if(R.width*R.height>innerWidth*innerHeight*.25)return;for(var y=e;y&&y!==x;y=y.parentElement)if(getComputedStyle(y).backgroundImage!='none')return;while(C(fg,bg)<4.6&&n++<20)bg=D(bg,.93);x.style.setProperty('background-color','rgb('+bg+')','important')}else{while(C(fg,bg)<4.6&&n++<20)fg=D(fg,.9);e.style.setProperty('color','rgb('+fg+')','important')}})}if(document.readyState!='loading')f();else document.addEventListener('DOMContentLoaded',f);setTimeout(f,1200);setTimeout(f,3000)})();</script><!--/kit-minf--></body></html>

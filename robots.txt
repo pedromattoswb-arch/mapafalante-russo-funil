@@ -1,3 +1,7 @@
 User-agent: *
 Disallow: /app
 Disallow: /k/
+Disallow: /obrigado
+Allow: /
+
+Sitemap: https://mapafalante-russo.vercel.app/sitemap.xml
