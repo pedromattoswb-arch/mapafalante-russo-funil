@@ -481,10 +481,11 @@
   }
   function opcoes(item, todos, campo) {
     var vis = {}; vis[norm(item[campo])] = 1; vis['k' + item.k] = 1;
+    var outro = campo === 'a' ? 'p' : 'a', proibido = norm(item[outro]);
     var mesmos = todos.filter(function (x) { return x.c === item.c; }), resto = todos;
     var out = [];
     [embaralha(mesmos.slice()), embaralha(resto.slice())].forEach(function (lista) {
-      lista.forEach(function (x) { if (out.length >= 3) return; var n = norm(x[campo]); if (!n || vis[n] || vis['k' + x.k]) return; vis[n] = 1; vis['k' + x.k] = 1; out.push(x); });
+      lista.forEach(function (x) { if (out.length >= 3) return; var n = norm(x[campo]); if (!n || vis[n] || vis['k' + x.k] || norm(x[outro]) === proibido) return; vis[n] = 1; vis['k' + x.k] = 1; out.push(x); });
     });
     return embaralha(out.concat([item]));
   }
