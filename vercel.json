@@ -2,7 +2,7 @@
  "cleanUrls": true,
  "trailingSlash": false,
  "redirects": [
-  { "source": "/assets/img/:f(.*)", "missing": [{ "type": "header", "key": "referer", "value": "https://mapafalante-russo\\.vercel\\.app/.*" }], "destination": "/", "permanent": false }
+  { "source": "/assets/img/:f(.*)", "missing": [{ "type": "header", "key": "referer", "value": "(https://mapafalante-russo\\.vercel\\.app/.*|https://crmprodutos\\.infomakerdigital\\.com\\.br/.*)" }], "destination": "/", "permanent": false }
  ],
  "rewrites": [
   { "source": "/app/:path((?!.*\\.).*)", "destination": "/app/index.html" }
